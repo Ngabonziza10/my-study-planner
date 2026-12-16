@@ -3,7 +3,7 @@
 ## Project Description
  Study Planner is a Flutter application that helps students organize their study goals and manage their study time.
 
-## Group 8
+## Group 19
  Members:
 1. NGABONZIZA Jean de Dieux - Rgn01486/2016
 2. FABRICE - 31620/2025
